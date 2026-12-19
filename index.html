@@ -30,7 +30,7 @@ canvas{display:block;margin:12px auto;width:min(94vw,400px,56vh);border:2px soli
 #load button{position:absolute;bottom:28px;left:50%;translate:-50% 0;font:inherit;color:#fff;background:#171040;border:2px solid #00e5ff;border-radius:14px;padding:12px 34px;cursor:pointer}
 @keyframes sp{to{transform:rotate(360deg)}}@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 </style>
-<div id="load" role="status"><h2>Neon Arcade</h2><div class="spin"></div><div class="bar"><i></i></div><p id="ltip">Warming up the arcade...</p><button id="skip">Skip</button></div>
+<div id="load" role="status"><h2>Study Hub Loader</h2><div class="spin"></div><div class="bar"><i></i></div><p id="ltip">Warming up the arcade...</p><button id="skip">Skip</button></div>
 <script>
 (()=>{const L=document.getElementById('load'),tips=['Tip: tap the covers to start any game.','Tip: your best scores are saved in this browser.','Tip: the Tools tab has a calculator, file reader and more.','Tip: most games work with arrow keys or touch.','Tip: use Restart if you get stuck.'];
 let n=0,done=false;document.documentElement.style.overflow='hidden';
@@ -39,7 +39,7 @@ const fin=()=>{if(done)return;done=true;clearInterval(tip);L.remove();document.d
 document.getElementById('skip').onclick=fin;setTimeout(fin,15000)})();
 </script>
 
-<h1>Neon Arcade</h1>
+<h1>Study Hub</h1>
 <div id="bar"></div>
 <div id="list"></div><div id="profile" hidden></div><div id="proxy" hidden></div>
 <div id="play" hidden><button id="back">All games</button> <button id="again">Restart</button><h2 id="name"></h2><div id="info"></div><canvas id="cv" width="400" height="500"></canvas><p id="how"></p></div>
